@@ -1,0 +1,13 @@
+.active{
+    display: flex;
+}
+
+.passive{
+    display: none;
+}
+.bg{
+    background-color: #112241;
+}
+.bg-2{
+    background-color: #0F172B;
+}
